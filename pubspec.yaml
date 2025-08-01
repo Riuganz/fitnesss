@@ -1,0 +1,39 @@
+name: fitnesss
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  firebase_core: ^2.30.0
+  firebase_auth: ^4.17.9
+  lottie: ^2.7.0
+  cloud_firestore: ^4.17.2
+  fl_chart: ^0.66.0
+  firebase_database: ^10.3.4
+  intl: ^0.19.0
+  firebase_storage: ^11.0.0
+  image_picker: ^1.1.0
+  google_fonts: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/animations/workout.json
+    - assets/animations/Cardio.json
+    - assets/animations/Gymdubble.json
+    - assets/profile.png
